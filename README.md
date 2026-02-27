@@ -1,2 +1,7 @@
 # Simple_ChatGPT-App
-Backend → FastAPI,  LLM → OpenAI API,  Frontend → Streamlit (simple UI)
+
+Backend → FastAPI
+
+LLM → OpenAI API
+
+Frontend → Streamlit (simple UI)
